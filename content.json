@@ -1,0 +1,119 @@
+{
+  "_readme": "Edit this file and commit it. The site reads everything from here on load. Text fields accept simple HTML such as <b>, <i> and <a href=''>.",
+
+  "name": "Fatemeh Mirzadeh Sarcheshmeh",
+  "short": "Fatemeh",
+
+  "roles": [
+    "PhD researcher @ University of Antwerp",
+    "Teaching LLMs to read proteomics papers",
+    "Metadata, quality control & FAIR data",
+    "Mechatronics engineer turned bioinformatician"
+  ],
+
+  "bio": "Hi, I'm Fatemeh, a PhD researcher in Computer Science at the University of Antwerp, in the Adrem Data Lab. My background is in mechanical and mechatronics engineering, but during my master's I got hooked on projects where AI meets biomedical research, and that curiosity changed my path. Today I build AI pipelines, mostly with large language models, that read scientific papers and raw mass spectrometry data and turn them into clean, standardized metadata. The goal is simple: make the huge amount of public proteomics data easier to find, trust and reuse.",
+
+  "education": [
+    { "degree": "PhD in Computer Science", "where": "University of Antwerp", "when": "Sep 2025 – present", "note": "AI-driven metadata annotation and quality control for reproducible mass spectrometry-based proteomics" },
+    { "degree": "M.S. in Mechatronics Engineering", "where": "University of Tehran", "when": "2022 – 2024", "note": "GPA 4/4, first in the cohort" },
+    { "degree": "B.S. in Mechanical Engineering", "where": "Shahid Beheshti University", "when": "2017 – 2022", "note": "" }
+  ],
+
+
+  "nowSub": "What I'm building and digging into these days.",
+  "now": [
+    { "tag": "Research", "title": "OPHELIA", "text": "A grounded agentic framework that reads proteomics papers and repository records and fills in standardized metadata, with every value linked back to the sentence it came from.", "status": { "label": "Preprint out", "tone": "green", "pulse": true }, "link": "https://doi.org/10.64898/2026.12.18.774841", "linkText": "Read the preprint" },
+    { "tag": "Standards", "title": "mzQC & HUPO-PSI quality control", "text": "Co-author of the mzQC standard and secretary of the HUPO-PSI Quality Control working group, proposing new controlled-vocabulary terms for QC metrics.", "status": { "label": "Ongoing", "tone": "cyan", "pulse": false }, "link": "https://doi.org/10.64898/2026.10.02.756144", "linkText": "Read the preprint" },
+    { "tag": "Research", "title": "Peptides nobody expected", "text": "De novo peptide sequencing on unidentified spectra from public human proteomics data, to find out what else is hiding in there.", "status": { "label": "Writing", "tone": "amber", "pulse": true } },
+    { "tag": "Research", "title": "Judging the extractions", "text": "LLM-as-judge pipelines and benchmarks that check whether extracted metadata is actually supported by the source text.", "status": { "label": "In progress", "tone": "coral", "pulse": true } },
+    { "tag": "Building", "title": "Identification-free QC metrics", "text": "Quality metrics computed straight from raw MS data, no peptide identification needed, exported as mzQC.", "status": { "label": "In progress", "tone": "coral", "pulse": false } },
+    { "tag": "Exploring", "title": "Beyond proteomics", "text": "Taking the same extraction ideas to metabolomics and food-omics papers.", "status": { "label": "Exploring", "tone": "cyan", "pulse": false } }
+  ],
+
+  "journey": [
+    { "year": "2017", "text": "Started my bachelor's in mechanical engineering at Shahid Beheshti University." },
+    { "year": "2022", "text": "Finished the bachelor's and started a master's in mechatronics at the University of Tehran." },
+    { "year": "2023", "text": "Fell for AI in medicine: medical imaging, segmentation, disease classification. Started TA-ing machine learning courses." },
+    { "year": "2024", "text": "Graduated first in my master's program, with a 4/4 GPA." },
+    { "year": "2025", "text": "Spleen segmentation paper out in Scientific Reports. Moved to Antwerp and started my PhD with Wout Bittremieux." },
+    { "year": "2025", "text": "Won a BOF Seal of Excellence scholarship and an OBF fellowship for ELIXIR BioHackathon Europe." },
+    { "year": "2026", "text": "Fetal head measurement paper in Discover Artificial Intelligence. Became the secretary of the HUPO-PSI Quality Control working group." },
+    { "year": "2026", "text": "mzQC preprint in October. At BePAc in Liège I presented a poster and gave a talk." },
+    { "year": "2026", "text": "Presented a poster and gave a talk at the Antwerp Bioinformatics Research Day." },
+    { "year": "2026", "text": "OPHELIA preprint on bioRxiv in December." }
+  ],
+
+  "pubSub": "Preprints first, then the medical imaging work from my engineering days.",
+  "publications": [
+    {
+      "venue": "bioRxiv · 2026",
+      "preprint": true,
+      "title": "OPHELIA: a grounded agentic framework for proteomics metadata extraction",
+      "authors": "H. Ramadasan, <b>F. Mirzadeh Sarcheshmeh</b>, I. Sitarik, K. Nastou, … L. Martens, W. Bittremieux, T. Claeys",
+      "blurb": "Three cooperating agents fill 38 metadata fields for a proteomics dataset and tie each value to its evidence in the paper. We ran it on 1,736 PRIDE datasets.",
+      "url": "https://doi.org/10.64898/2026.12.18.774841"
+    },
+    {
+      "venue": "bioRxiv · 2026",
+      "preprint": true,
+      "title": "mzQC: a versatile way to communicate quality information for biological mass spectrometry",
+      "authors": "C. Bielow, M. Walzer, N. Hoffmann, J. Uszkoreit, <b>F. Mirzadeh Sarcheshmeh</b>, … D. L. Tabb, W. Bittremieux",
+      "blurb": "One JSON-based community format for MS quality control metrics, shown across proteomics, metabolomics, lipidomics and imaging use cases. I built the longitudinal instrument monitoring use case.",
+      "url": "https://doi.org/10.64898/2026.10.02.756144"
+    },
+    {
+      "venue": "Discover Artificial Intelligence · 2026",
+      "preprint": false,
+      "title": "A robust stacking ensemble of dual backbones and self-supervised pretraining for automatic fetal head circumference measurement",
+      "authors": "<b>F. Mirzadeh Sarcheshmeh</b>, A. Karimi, N. Rahmati",
+      "blurb": "Two backbones, self-supervised pretraining and a stacking ensemble to measure fetal head circumference from ultrasound automatically.",
+      "url": "https://doi.org/10.1007/s44163-026-02026-0"
+    },
+    {
+      "venue": "Scientific Reports · 2025",
+      "preprint": false,
+      "title": "Improving spleen segmentation in ultrasound images using a hybrid deep learning framework",
+      "authors": "A. Karimi, J. Seraj, <b>F. Mirzadeh Sarcheshmeh</b>, A. Sajjadian Moosavi, M. Shariat Panahi",
+      "blurb": "A hybrid deep learning model that segments the spleen in noisy ultrasound images more reliably.",
+      "url": "https://www.nature.com/articles/s41598-025-85632-9"
+    }
+  ],
+  "scholar": "https://scholar.google.co.uk/citations?hl=en&user=PfyoTKwAAAAJ",
+
+  "awards": [
+    { "title": "PhD Scholarship, Seal of Excellence", "where": "University of Antwerp, BOF", "when": "2025 – 2026", "text": "Competitive doctoral funding in computer science and bioinformatics." },
+    { "title": "OBF Event Fellowship", "where": "Open Bioinformatics Foundation", "when": "Nov 2025", "text": "Travel grant for ELIXIR BioHackathon Europe 2025." },
+    { "title": "Master's Academic Award", "where": "University of Tehran", "when": "2022 – 2024", "text": "Highest GPA in the mechatronics cohort, four semesters in a row." }
+  ],
+
+  "projects": [
+    { "title": "Ultrasound-based intestinal adhesion detection", "url": "https://github.com/fatemehmirzade/Ultrasound-based-Intestinal-Adhesion-Detection" },
+    { "title": "Advanced spleen segmentation framework", "url": "https://github.com/fatemehmirzade/Advanced-Spleen-Segmentation-Framework" },
+    { "title": "Person identification with an EfficientNet Siamese network", "url": "https://github.com/fatemehmirzade/EfficientNet-Siamese-Network" },
+    { "title": "Image generation and quality optimization", "url": "https://github.com/fatemehmirzade/Image-Generation-and-Quality-Optimization" },
+    { "title": "Pneumonia screening model", "url": "https://github.com/fatemehmirzade/Pneumonia-Screening-Model" },
+    { "title": "VGG16 network compression on CIFAR-10", "url": "https://github.com/fatemehmirzade/Optimized-Neural-Network-Compression-Using-VGG16-Architecture-on-CIFAR-10-Dataset" }
+  ],
+
+  "contact": {
+    "coords": "51.2194°N · 4.4025°E",
+    "station": "University of Antwerp · Belgium",
+    "email": "Fatemeh.MirzadehSarcheshmeh@uantwerpen.be",
+    "github": "https://github.com/fatemehmirzade",
+    "linkedin": "https://www.linkedin.com/in/fatemeh-mirzadeh-sarcheshmeh/",
+    "orcid": "https://orcid.org/0009-0009-5331-6512"
+  },
+
+  "spectrumNote": "Every dataset in a public repository starts as millions of spectra like these. Without good metadata, nobody knows which sample, instrument or method made them, so they're very hard to reuse. My work is about getting that context back.",
+
+  "botName": "Pip",
+  "botLines": [
+    "Hi! I'm Pip. I check metadata for a living.",
+    "Found an SDRF field with no evidence. Flagging it!",
+    "38 fields filled, every one with a source.",
+    "Is that an unexpected peptide?",
+    "Quality control first, conclusions later.",
+    "FAIR data makes me hover higher.",
+    "Psst, the preprints are in the Publications section."
+  ]
+}
